@@ -6,3 +6,5 @@
 2. Was soll ein *rudimentärer* Cache denn leisten?
 
 3. (Falls die Ports als eigene Klasse implementiert werden) Darf die Fehlerbehandlung denn im Port stattfinden?
+
+4. Ist es legitim, das Logging durch 
