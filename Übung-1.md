@@ -3,4 +3,6 @@
 
 1. Hotel-Klasse: Ist die Zahl die ID?
 
-2. 
+2. Was soll ein *rudimentärer* Cache denn leisten?
+
+3. (Falls die Ports als eigene Klasse implementiert werden) Darf die Fehlerbehandlung denn im Port stattfinden?
