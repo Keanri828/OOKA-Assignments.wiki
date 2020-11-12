@@ -8,3 +8,5 @@
 3. (Falls die Ports als eigene Klasse implementiert werden) Darf die Fehlerbehandlung denn im Port stattfinden?
 
 4. Ist es legitim, das Logging durch die verschiedenen Port-Klassen zu realisieren? Soll in die Konsole oder in eine Datei geloggt werden?
+
+Tests? Nur die äußere Funktionalität durch den externen Client oder auch andere?
